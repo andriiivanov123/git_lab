@@ -1,1 +1,3 @@
-some data for the first commit here
+some data for the first commit here. just a change
+
+some additional data for diff
